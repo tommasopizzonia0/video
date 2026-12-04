@@ -38,3 +38,7 @@ examples/*/*.mp4
 examples/globe/*.png
 # Local live session (npm run dev, #live)
 live/
+
+# /brag: video di lancio (uscite locali)
+brag-output/
+brag-output-*/
