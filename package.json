@@ -17,7 +17,8 @@
     "photos": "node scripts/photos.mjs",
     "sounds": "node scripts/sounds.mjs",
     "cutout": "node scripts/cutout.mjs",
-    "bench:preview": "node scripts/bench-preview.mjs"
+    "bench:preview": "node scripts/bench-preview.mjs",
+    "brag:update": "node scripts/brag-update.mjs"
   },
   "dependencies": {
     "@fontsource-variable/bricolage-grotesque": "^5.3.0",

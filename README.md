@@ -41,6 +41,15 @@ Scorciatoie: `Spazio` play/pausa · `S` dividi · `Canc` elimina la selezione ·
 
 L'export registra l'anteprima in tempo reale: un video di 30 secondi richiede circa 30 secondi. Tieni la scheda aperta e in primo piano mentre esporta. Funziona al meglio su Chrome o Edge.
 
+## /brag: video di lancio fatti da Claude
+
+Dentro il repo c'è [/brag](https://github.com/latent-spaces/brag) (MIT, di Shunit Haviv Hakimi): apri Claude Code
+nella cartella e scrivi `/brag` (o «facciamo un video di lancio di …» con un sito o un progetto). Claude legge il
+prodotto, scrive il piano scena per scena e costruisce il video **come composizione Motion**, così poi lo apri e
+lo modifichi nello studio come qualsiasi altro video. Le uscite vanno in `brag-output/` (non finiscono su GitHub).
+Come si adatta a questo editor: [.claude/skills/brag/IN-THIS-REPO.md](.claude/skills/brag/IN-THIS-REPO.md).
+Per aggiornarlo all'ultima versione: `npm run brag:update`.
+
 ## Usarlo online
 
 Ogni modifica su `main` viene pubblicata su GitHub Pages: https://tommasopizzonia0.github.io/video/
